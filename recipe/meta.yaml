@@ -3,7 +3,7 @@
 
 package:
   name: r-ash
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8b0a7bc39dd0ce2172f09edc5b5e029347d041a4d508bbff3f3fd6f69450c2ab
 
 build:
-  number: 1010
+  number: 1011
   rpaths:
     - lib/R/lib/
     - lib/
